@@ -15,4 +15,4 @@
 * [some definitions](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
 
 **Sources**
-* [some Sources]()
+* [some Sources](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
