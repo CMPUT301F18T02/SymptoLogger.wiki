@@ -27,15 +27,15 @@
     <td>Basic Flow</td>
     <td>
         <ul>
-            <li list_style="none">1. User clicks the button to add a new concern.</li>
+            <li>1. User clicks the button to add a new concern.</li>
             <li>2. System prompts user to enter a title.</li>
-3. User enters title.
-4. System prompts user for description.
-5. User enters description.
-6. System prompts user for the date.
-7. User enters the date. 
-8. System gives user the option to add a comment.
-9. User clicks finish.
+            <li>3. User enters title.</li>
+            <li>4. System prompts user for description.</li>
+            <li>5. User enters description.</li>
+            <li>6. System prompts user for the date.</li>
+            <li>7. User enters the date.</li> 
+            <li>8. System gives user the option to add a comment.</li>
+            <li>9. User clicks finish.</li>
         </ul>
     </td>
   </tr>
