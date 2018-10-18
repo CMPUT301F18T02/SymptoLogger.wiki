@@ -37,12 +37,12 @@
   </tr>
   <tr>
     <td>Exceptions</td>
-    <td>* 3. If user enters title longer than 30 characters.
-* 3.1 System displays error message
-* 3.2 System returns to step 2
-* 5 If user enters description longer than 300 characters.
-* 5.1 System displays error message
-* 5.2 System returns to step 4   
+    <td>1. 3. If user enters title longer than 30 characters.
+3.1 System displays error message
+3.2 System returns to step 2
+5 If user enters description longer than 300 characters.
+5.1 System displays error message
+5.2 System returns to step 4   
 </td>
   </tr>
 </table>  
