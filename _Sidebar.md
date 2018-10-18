@@ -9,7 +9,7 @@
 * [some Release Planning]()
 
 **Glossary**
-* [some definitions]()
+* [some definitions](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
 
 **Sources**
 * [some Sources]()
