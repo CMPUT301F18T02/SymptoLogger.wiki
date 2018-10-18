@@ -5,4 +5,4 @@
 
 **Release Planning**
 
-**Glossary and Information Sources**
+**Glossary and Sources**
