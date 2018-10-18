@@ -8,5 +8,8 @@
 **Release Planning**
 * [some Release Planning]()
 
-**Glossary and Sources**
+**Glossary**
+* [some definitions]()
+
+**Sources**
 * [some Sources]()
