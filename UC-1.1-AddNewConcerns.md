@@ -27,7 +27,7 @@
     <td>Basic Flow</td>
     <td>
         <ul>
-            <li list-style="none">1. User clicks the button to add a new concern.</li>
+            <li list_style="none">1. User clicks the button to add a new concern.</li>
             <li>2. System prompts user to enter a title.</li>
 3. User enters title.
 4. System prompts user for description.
