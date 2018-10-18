@@ -25,24 +25,24 @@
   </tr>
   <tr>
     <td>Basic Flow</td>
-    <td>User clicks the button to add a new concern.
-System prompts user to enter a title.
-User enters title.
-System prompts user for description.
-User enters description.
-System prompts user for the date.
-User enters the date. 
-System gives user the option to add a comment.
-User clicks finish.</td>
+    <td>1. User clicks the button to add a new concern.
+2. System prompts user to enter a title.
+3. User enters title.
+4. System prompts user for description.
+5. User enters description.
+6. System prompts user for the date.
+7. User enters the date. 
+8. System gives user the option to add a comment.
+9. User clicks finish.</td>
   </tr>
   <tr>
     <td>Exceptions</td>
-    <td>3. If user enters title longer than 30 characters.
-3.1 System displays error message
-3.2 System returns to step 2
-5 If user enters description longer than 300 characters.
-5.1 System displays error message
-5.2 System returns to step 4   
+    <td>* 3. If user enters title longer than 30 characters.
+* 3.1 System displays error message
+* 3.2 System returns to step 2
+* 5 If user enters description longer than 300 characters.
+* 5.1 System displays error message
+* 5.2 System returns to step 4   
 </td>
   </tr>
 </table>  
