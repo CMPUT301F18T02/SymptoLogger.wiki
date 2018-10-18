@@ -25,7 +25,8 @@
   </tr>
   <tr>
     <td>Basic Flow</td>
-    <td>1. User clicks the button to add a new concern.
+    <td>
+        <ul>1. User clicks the button to add a new concern.
 2. System prompts user to enter a title.
 3. User enters title.
 4. System prompts user for description.
@@ -33,7 +34,9 @@
 6. System prompts user for the date.
 7. User enters the date. 
 8. System gives user the option to add a comment.
-9. User clicks finish.</td>
+9. User clicks finish.
+        </ul>
+    </td>
   </tr>
   <tr>
     <td>Exceptions</td>
