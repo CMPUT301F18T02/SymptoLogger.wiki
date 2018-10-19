@@ -31,11 +31,14 @@ System displays the list of concerns that the patient has entered, showing title
   </tr>
   <tr>
     <td>Exceptions</td>
-    <td>3.1 The user has no concerns on their account
-3.1.1 System displays message "no concerns".
-3.1.2 System gives user the option to add a new concern.
-3.2 If care providers are not assigned to a patient.
-3.2.1 System does not display list of concerns for that patient.
+    <td> 
+<ul>
+<li>3.1 The user has no concerns on their account
+<li>3.1.1 System displays message "no concerns".</li>
+<li>3.1.2 System gives user the option to add a new concern.</li>
+<li>3.2 If care providers are not assigned to a patient.</li>
+<li>3.2.1 System does not display list of concerns for that patient.</li>
+</ul>
 </td>
   </tr>
   <tr>
