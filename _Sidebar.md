@@ -16,7 +16,11 @@
 * [3.1 CreateNewProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki?UC-3.1-CreateNewProfile)
 * [3.2 EditProfileDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-EditProfileDetails)
 * [3.3 DisplayWelcomeScreen](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.3-DisplayWelcomeScreen)
-* [3.4 ViewContactDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.4-ViewContactDetails) 
+* [3.4 ViewContactDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.4-ViewContactDetails)
+* [4.1 SearchConcerns](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-4.1-SearchConcerns)
+* [5.1 SavingConcernsAndRecords](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-5.1-SavingConcernsAndRecords)
+* [6.1 ViewPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.1-ViewPhotos)
+* [6.2 DisplayRecordLocations](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.2-DisplayRecordLocations)
 
 **UI Mockup and Storyboard**
 * [some UI]()
@@ -28,4 +32,4 @@
 * [some definitions](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
 
 **Sources**
-* [some Sources](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
+* [Sources and Acknowledgements](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
