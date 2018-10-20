@@ -21,7 +21,7 @@
     </tr>
     <tr>
         <td>Postcondition</td>
-        <td>Concern has been modified.<td>
+        <td>Concern has been modified.</td>
     </tr>
     <tr>
         <td>Basic Flow</td>
@@ -54,7 +54,7 @@
         <td>
             <ul>
                 <li>UC 1.1, 1.2, 1.3</li>
-                <li>US 01.03.01, 01.04.01, 01.05.01</li>
+                <li>US 01.03.01, 01.04.01, 01.05.01, 02.02.01</li>
             </ul>
         </td>
     </tr>
