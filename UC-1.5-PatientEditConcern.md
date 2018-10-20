@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td>Goal</td>
-        <td>Patient is able to modify a concern (adding comments, records, pictures, deleting the concern or a record, etc.).</td>
+        <td>Patient is able to modify a concern (adding comments, records, pictures, deleting the concern or a record, body location, etc.).</td>
     </tr>
     <tr>
         <td>Trigger</td>
@@ -54,7 +54,7 @@
         <td>
             <ul>
                 <li>UC 1.1, 1.2, 1.3</li>
-                <li>US 01.03.01, 01.04.01, 01.05.01, 02.02.01</li>
+                <li>US 01.03.01, 01.04.01, 01.05.01, 02.02.01, 02.04.01</li>
             </ul>
         </td>
     </tr>
