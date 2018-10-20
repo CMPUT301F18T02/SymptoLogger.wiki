@@ -6,6 +6,17 @@
 * [1.2 ListConcerns](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.2-ListConcerns)
 * [1.3 SelectConcern](https://github.com/CMPUT301F18T02/SysmptoLogger/wiki/UC-1.3-SelectConcern)
 * [1.4 AddGeoLocation](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.4-AddGeoLocation)
+* [1.5 PatientEditConcern](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.5-PatientEditConcern)
+* [1.6 ViewBodyModel](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.6-ViewBodyModel)
+* [1.7 UserContactInfo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.7-UserContactInfo)
+* [2.1 UploadPhotoOption](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.1-UploadPhotoOption)
+* [2.2 DeletePhotoOption](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.2-DeletePhotoOption)
+* [2.3 ViewPhotoSlideShow](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.3-ViewPhotoSlideShow)
+* [2.4 CareProviderAddComments](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.4-CareProviderAddComments)
+* [3.1 CreateNewProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki?UC-3.1-CreateNewProfile)
+* [3.2 EditProfileDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-EditProfileDetails)
+* [3.3 DisplayWelcomeScreen](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.3-DisplayWelcomeScreen)
+* [3.4 ViewContactDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.4-ViewContactDetails) 
 
 **UI Mockup and Storyboard**
 * [some UI]()
