@@ -25,21 +25,25 @@
   </tr>
   <tr>
     <td>Basic Flow</td>
-    <td>System prompts user to log in.
-User logs in.
-System displays the list of concerns that the patient has entered, showing title, date and number of records in this concern.</td>
+    <td>
+        <ul>
+            <li>1. System prompts user to log in.</li>
+            <li>2. User logs in.</li>
+            <li>3. System displays the list of concerns that the patient has entered, showing title, date and number of records in this concern.</li>
+        </ul>
+    </td>
   </tr>
   <tr>
     <td>Exceptions</td>
     <td> 
-<ul>
-<li>3.1 The user has no concerns on their account
-<li>3.1.1 System displays message "no concerns".</li>
-<li>3.1.2 System gives user the option to add a new concern.</li>
-<li>3.2 If care providers are not assigned to a patient.</li>
-<li>3.2.1 System does not display list of concerns for that patient.</li>
-</ul>
-</td>
+        <ul>
+            <li>3.1 The user has no concerns on their account
+            <li>3.1.1 System displays message "no concerns".</li>
+            <li>3.1.2 System gives user the option to add a new concern.</li>
+            <li>3.2 If care providers are not assigned to a patient.</li>
+            <li>3.2.1 System does not display list of concerns for that patient.</li>
+        </ul>
+    </td>
   </tr>
   <tr>
     <td>Related Items</td>
