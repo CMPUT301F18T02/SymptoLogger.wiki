@@ -39,6 +39,6 @@
         </td>
     <tr>
         <td>Related Items</td>
-        <td>UC 1.2</td>
+        <td><ul><li>UC 1.2</li></ul></td>
     </tr>
 </table>
