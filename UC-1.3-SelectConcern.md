@@ -39,6 +39,11 @@
         </td>
     <tr>
         <td>Related Items</td>
-        <td><ul><li>UC 1.2</li></ul></td>
+        <td>
+            <ul>
+                <li>UC 1.2</li>
+                <li>US 02.01.01</li>
+            </ul>
+        </td>
     </tr>
 </table>
