@@ -4,7 +4,7 @@
 **Use Cases**
 * [1.1 AddNewConcerns](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.1-AddNewConcerns)
 * [1.2 ListConcerns](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.2-ListConcerns)
-* [1.3 SelectConcern](https://github.com/CMPUT301F18T02/SysmptoLogger/wiki/UC-1.3-SelectConcern)
+* [1.3 SelectConcern](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.3-SelectConcern)
 * [1.4 AddGeoLocation](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.4-AddGeoLocation)
 * [1.5 PatientEditConcern](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.5-PatientEditConcern)
 * [1.6 ViewBodyModel](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.6-ViewBodyModel)
