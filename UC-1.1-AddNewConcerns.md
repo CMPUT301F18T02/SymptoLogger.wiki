@@ -52,4 +52,12 @@
        </ul>
     </td>
   </tr>
+  <tr>
+    <td>Related Items</td>
+    <td>
+       <ul>
+          <li>US 01.01.01, 01.01.02, 01.01.03</li>
+       </ul>
+    </td>
+  </tr>
 </table>  
