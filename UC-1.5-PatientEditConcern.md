@@ -34,7 +34,7 @@
                 <li>5. Patient clicks save button.</li>
                 <li>6. System prompts patient to confirm.</li>
                 <li>7. Patient confirms.</li>
-                <li>8. System saves records and returns to description screen.</li>
+                <li>8. System saves records, with a time stamp, and returns to description screen.</li>
             </ul>
         </td>
     </tr>
@@ -54,7 +54,7 @@
         <td>
             <ul>
                 <li>UC 1.1, 1.2, 1.3</li>
-                <li>US 01.03.01, 01.04.01, 01.05.01, 02.02.01, 02.04.01, 02.05.01</li>
+                <li>US 01.03.01, 01.04.01, 01.05.01, 02.02.01, 02.04.01, 02.05.01, 02.08.01</li>
             </ul>
         </td>
     </tr>
