@@ -37,7 +37,7 @@
     <td>Exceptions</td>
     <td> 
         <ul>
-            <li>3.1 The user has no concerns on their account
+            <li>3.1 The user has no concerns on their account</li>
             <li>3.1.1 System displays message "no concerns".</li>
             <li>3.1.2 System gives user the option to add a new concern.</li>
             <li>3.2 If care providers are not assigned to a patient.</li>
@@ -47,6 +47,11 @@
   </tr>
   <tr>
     <td>Related Items</td>
-    <td>UC 1.3</td>
+    <td>
+        <ul>
+            <li>UC 1.3</li>
+            <li>US 01.02.01</li>
+        </ul>
+    </td>
   </tr>
 </table>
