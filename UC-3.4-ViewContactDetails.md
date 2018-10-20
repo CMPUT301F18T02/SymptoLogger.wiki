@@ -4,7 +4,7 @@
         <td>UC 3.4 ViewContactDetails</td>
     </tr>
     <tr>
-        <td>Participating Actors<td>
+        <td>Participating Actors</td>
         <td>Patients, Care Providers</td>
     </tr>
     <tr>
