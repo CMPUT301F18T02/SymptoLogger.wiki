@@ -67,7 +67,7 @@
         <td>Related Items</td>
         <td>
             <ul>
-                <li>US 03.01.01</li>
+                <li>US 03.01.01, 03.01.02, 03.01.03</li>
             </ul>
         </td>
     </tr>
