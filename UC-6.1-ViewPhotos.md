@@ -50,7 +50,7 @@
         <td>Related Items</td>
         <td>
             <ul>
-                <li></li>
+                <li>US 09.02.01</li>
             </ul>
         </td>
     </tr>
