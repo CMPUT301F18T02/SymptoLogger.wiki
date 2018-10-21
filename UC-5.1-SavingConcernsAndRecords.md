@@ -24,6 +24,7 @@
         <td>Modified concern/record is saved to server.</td>
     </tr>
     <tr>
+        <td>Basic Flow</td>
         <td>
             <ul>
                 <li>1. User is viewing a concern/record.</li>
@@ -52,7 +53,7 @@
         <td>Related Items</td>
         <td>
             <ul>
-                <li></li>
+                <li>US 08.01.01</li>
             </ul>
         </td>
     </tr>
