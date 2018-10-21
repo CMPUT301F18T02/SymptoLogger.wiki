@@ -7,10 +7,8 @@ Welcome to the _SymptoLogger_ wiki! Here, you will be able to find out all about
 # Contributors
 (Alphabetically, by surname)
 
-<table>
-<tr><td>[Remi Arshad](https://github.com/Imer45)</td></tr>
-<tr></td>[Noni Hua](https://github.com/ne-v0y)</td></tr>
-<tr><td>[Jason Lee](https://github.com/dec9k)</td></tr>
-<tr><td>[Patrick Tamm](https://github.com/PTamm)</td></tr>
-<tr><td>[Kaiwen Zhang](https://github.com/Kaiwenkevinz)</td></tr>
-</table>
+[Remi Arshad](https://github.com/Imer45),  
+[Noni Hua](https://github.com/ne-v0y),  
+[Jason Lee](https://github.com/dec9k),  
+[Patrick Tamm](https://github.com/PTamm),  
+[Kaiwen Zhang](https://github.com/Kaiwenkevinz)
