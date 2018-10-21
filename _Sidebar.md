@@ -13,7 +13,7 @@
 * [2.2 DeletePhotoOption](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.2-DeletePhotoOption)
 * [2.3 ViewPhotoSlideShow](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.3-ViewPhotoSlideShow)
 * [2.4 CareProviderAddComments](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.4-CareProviderAddComments)
-* [3.1 CreateNewProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki?UC-3.1-CreateNewProfile)
+* [3.1 CreateNewProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.1-CreateNewProfile)
 * [3.2 EditProfileDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-EditProfileDetails)
 * [3.3 DisplayWelcomeScreen](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.3-DisplayWelcomeScreen)
 * [3.4 ViewContactDetails](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-3.4-ViewContactDetails)
