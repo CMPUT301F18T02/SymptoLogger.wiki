@@ -13,7 +13,7 @@
         <td>Patient selects add geographic location option from concern description screen.</td>
     <tr>
         <td>Precondition</td>
-        <td>Patient has logged in, and has selected a concern from the list view.</td>
+        <td>Patient has logged in, and has selected a concern from the list view. Patient has location services enabled.</td>
     </tr>
         <td>Postcondition</td>
         <td>A geographic location has been associated with the record/concern on a map.</td>
@@ -39,6 +39,9 @@
                 <li>1. If the patient has no concerns in the list view.</li>
                 <li>1.1 System displays "No Concerns."</li>
                 <li>1.2 System gives user the option of exiting.</li>
+                <li>4. If patient is offline/does not have location services.</li>
+                <li>4.1 System displays error message stating that patient must be online.</li>
+                <li>4.2 System returns to step 3.</li>
                 <li>5. If no records present.</li>
                 <li>5.1 System displays no records message.</li>
                 <li>5.2 System allows patient to add new record to concern or exit.</li>
