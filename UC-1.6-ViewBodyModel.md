@@ -33,7 +33,7 @@
                 <li>4. User selects which view they want, front or back.</li>
                 <li>5. System displays desired view.</li>
                 <li>6. User selects body part on model to see photos pertaining to that body part.</li>
-                <li>7. System displays list of photo records pertaining to the body part.</li>
+                <li>7. System displays list of photo records pertaining to the body part; body part will remain highlighted while viewing list of photos.</li>
             </ul>
         </td>
     </tr>
@@ -52,7 +52,7 @@
         <td>
             <ul>
                 <li>UC 1.2, 1.3, 1.5</li>
-                <li>US 02.09.01</li?
+                <li>US 02.09.01, 11.01.01, 11.02.01, 11.03.01, 11.04.01</li>
             </ul>
         </td>
     </tr>
