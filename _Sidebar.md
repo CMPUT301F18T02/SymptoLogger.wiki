@@ -9,6 +9,7 @@
 * [1.5 PatientEditConcern](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.5-PatientEditConcern)
 * [1.6 ViewBodyModel](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.6-ViewBodyModel)
 * [1.7 UserContactInfo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.7-UserContactInfo)
+* [1.8 ViewIndividualRecord](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-1.8-ViewIndividualRecord)
 * [2.1 UploadPhotoOption](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.1-UploadPhotoOption)
 * [2.2 DeletePhotoOption](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.2-DeletePhotoOption)
 * [2.3 ViewPhotoSlideShow](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-2.3-ViewPhotoSlideShow)
