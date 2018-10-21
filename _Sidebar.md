@@ -31,7 +31,7 @@
 * [some Release Planning]()
 
 **Glossary**
-* [some definitions](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
+* [_SymptoLogger_ Glossary](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
 
 **Sources**
 * [Sources and Acknowledgements](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
