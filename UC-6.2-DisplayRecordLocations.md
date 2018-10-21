@@ -48,7 +48,8 @@
         <td>Related Items</td>
         <td>
             <ul>
-                <li></li>
+                <li>UC 1.4</li>
+                <li>US 10.03.01</li>
             </ul>
         </td>
     </tr>
