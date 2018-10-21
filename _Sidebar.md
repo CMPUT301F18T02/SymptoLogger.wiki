@@ -21,6 +21,7 @@
 * [5.1 SavingConcernsAndRecords](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-5.1-SavingConcernsAndRecords)
 * [6.1 ViewPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.1-ViewPhotos)
 * [6.2 DisplayRecordLocations](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.2-DisplayRecordLocations)
+* [7.1 CareProviderAddPatient]()
 
 **UI Mockup and Storyboard**
 * [some UI]()
