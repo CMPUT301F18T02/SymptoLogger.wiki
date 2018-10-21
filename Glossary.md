@@ -12,3 +12,5 @@ Below are some relevant definitions for this project.
 
 **Model:** A "paper-doll" version of the patient that will be used to indicate where photos have been taken.
 
+**Location:** A particular position; Can be referred to Geo-graphical location or location on the Model.
+
