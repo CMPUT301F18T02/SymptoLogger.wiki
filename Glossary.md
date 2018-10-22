@@ -9,9 +9,9 @@ Below are some relevant definitions for this project.
 
 **Location:** A place where something is or could be located. [See here](https://www.thefreedictionary.com/location).
 
-**Model:** .
+**Model:** A small object, usually built to scale, that represents in detail another, often larger object. [See here](https://www.thefreedictionary.com/model). In our case, a "paper-doll" representation of the patient.
 
-**Patient:** The user that has a health concern they would like to track.
+**Patient:** One who receives medical attention, care, or treatment. [See here](https://www.thefreedictionary.com/patient).
 
 **Record:** Any item that relates to the concern; photos, location, comments, etc.
 
