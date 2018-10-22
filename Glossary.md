@@ -2,13 +2,14 @@ Below are some relevant definitions for this project.
 
 ***
 
-**Care Provider:** The user that is assigned to the patient to help them or diagnose the patient's concerns (e.g. doctors, nureses, etc.).
+**Care Provider:** A person who helps in identifying or preventing or treating an illness or disability. [See](https://www.thefreedictionary.com/health+care+provider).
 
-**Concern:** The health condition, real or imaginary, that the patient would like to keep track of; the problem the patient would like to track.
+**Concern:** A matter that relates to or affects one; A troubled or anxious state of mind. [See](https://www.thefreedictionary.com/concern
+).
 
-**Location:** A particular position; Can refer to Geo-graphical location or location on the Model (i.e. body location).
+**Location:** A place where something is or could be located. [See](https://www.thefreedictionary.com/location).
 
-**Model:** A "paper-doll" version of the patient that will be used to indicate where photos have been taken.
+**Model:** .
 
 **Patient:** The user that has a health concern they would like to track.
 
