@@ -67,7 +67,7 @@
             <li> Body location</li>
             <li> Geo-location</li>
         </ul></li>
-    <li> [UC 7.1] Care provider add new patient(November 23rd, 2018)</li>
+    <li> [UC 7.1] Care provider adds new patient(November 23rd, 2018)</li>
     <li> Release video (November 30th, 2018)</li>
     <li> Documentation (Ongoing)</li>
 </ul>
