@@ -2,12 +2,12 @@ Below are some relevant definitions for this project.
 
 ***
 
-**Care Provider:** A person who helps in identifying or preventing or treating an illness or disability. [See](https://www.thefreedictionary.com/health+care+provider).
+**Care Provider:** A person who helps in identifying or preventing or treating an illness or disability. [See here](https://www.thefreedictionary.com/health+care+provider).
 
-**Concern:** A matter that relates to or affects one; A troubled or anxious state of mind. [See](https://www.thefreedictionary.com/concern
+**Concern:** A matter that relates to or affects one; A troubled or anxious state of mind. [See here](https://www.thefreedictionary.com/concern
 ).
 
-**Location:** A place where something is or could be located. [See](https://www.thefreedictionary.com/location).
+**Location:** A place where something is or could be located. [See here](https://www.thefreedictionary.com/location).
 
 **Model:** .
 
