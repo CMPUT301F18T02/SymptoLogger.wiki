@@ -1,1 +1,1 @@
-[UI Prototype demo](https://www.figma.com/file/TbHhsJQSObuIrKcqMkIwiRn1/301-project?node-id=0%3A1)
+Complete UI Prototype page is available [here](https://www.figma.com/file/TbHhsJQSObuIrKcqMkIwiRn1/301-project?node-id=0%3A1).
