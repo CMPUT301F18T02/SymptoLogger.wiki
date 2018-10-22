@@ -22,6 +22,7 @@
 * [6.1 ViewPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.1-ViewPhotos)
 * [6.2 DisplayRecordLocations](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-6.2-DisplayRecordLocations)
 * [7.1 CareProviderAddPatient](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.1-CareProviderAddPatient)
+* [7.2 DisplayUserIDsAndLogin](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.2-DisplayUserIDsAndLogin)
 
 **UI Mockup and Storyboard**
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
