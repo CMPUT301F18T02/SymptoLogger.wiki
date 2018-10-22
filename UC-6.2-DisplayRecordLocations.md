@@ -34,7 +34,7 @@
         </td>
     </tr>
     <tr>
-        <td>Exception</td>
+        <td>Exceptions</td>
         <td>
             <ul>
                 <li>3. If no records for that patient have location tags.</li>
