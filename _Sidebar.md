@@ -28,7 +28,7 @@
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
 
 **Release Planning**
-* [some Release Planning]()
+* [Release Plan](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-Plan)
 
 **Glossary and Additional Information**
 * [_SymptoLogger_ Glossary](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
