@@ -25,7 +25,7 @@
 * [7.1 CareProviderAddPatient](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.1-CareProviderAddPatient)
 
 **UI Mockup and Storyboard**
-* [some UI]()
+* [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
 
 **Release Planning**
 * [some Release Planning]()
