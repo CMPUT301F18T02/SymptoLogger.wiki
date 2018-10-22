@@ -1,7 +1,7 @@
 <table>
     <tr>
         <td>Use Case Name</td>
-        <td>UC 1.8 ViewIndividualRecord</td>
+        <td>UC 1.7 ViewIndividualRecord</td>
     </tr>
         <td>Participating Actors</td>
         <td>Care Providers, Patients</td>
