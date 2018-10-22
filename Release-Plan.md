@@ -48,3 +48,26 @@
 </ul>
 
 # Project Part 5 (by December 3rd, 2018)
+
+
+<ul>
+    <li> [UC 2.1] Adding photos exceptions: maximum number of pictures allowed and maximum photo size (November 23rd, 2018)</li>
+    <li> [UC 2.3] View of all photos: slide show option (November 26th, 2018)</li>
+    <li> [UC 6.2] View of all geographic locations; map display (November 26th, 2018)</li>
+    <li> [UC 3.3] Care provider view (November 26th, 2018)
+        <ul>
+            <li> Restrict to assigned patients</li>
+            <li> Detect/record assigned patients</li>
+        </ul></li>
+    <li> [UC 2.4] Care provider add comments (November 26th, 2018)</li>
+    <li> [UC 3.2] Edit profile details (November 23rd, 2018)</li>
+    <li> [UC 4.1] Search features (November 26th, 2018)
+        <ul>
+            <li> Keywords</li>
+            <li> Body location</li>
+            <li> Geo-location</li>
+        </ul></li>
+    <li> [UC 7.1] Care provider add new patient(November 23rd, 2018)</li>
+    <li> Release video (November 30th, 2018)</li>
+    <li> Documentation (Ongoing)</li>
+</ul>
