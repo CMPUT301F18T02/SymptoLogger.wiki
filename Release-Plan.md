@@ -16,8 +16,8 @@
         <ul>
             <li> [UC 7.2] Login page with usernames (November 4th, 2018)</li>
             <li> [UC 3.1] Create profile (November 4th, 2018)</li>
-            <li> [UC 1.1] Add concerns (November 11th)</li>
-            <li> [UC 1.2, 3.3] List concerns (November 11th)</li>
+            <li> [UC 1.1] Add concerns (November 11th, 2018)</li>
+            <li> [UC 1.2, 3.3] List concerns (November 11th, 2018)</li>
             <li> [UC 1.3] Select and view concerns (November 11th, 2018)
                 <ul>
                     <li>List records</li>
