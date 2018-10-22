@@ -7,7 +7,7 @@ Complete UI Prototype page is available [here](https://www.figma.com/file/TbHhsJ
 
 ![Storytelling overview](https://lh5.googleusercontent.com/3yIJa09Wp3fv00SKY-rs8e4lQiJufTR2wuyasvNCZnMEsCKx8hAfeU1SAGAlcgRiwHwoEQpZbeCyE69pKQk52rVn2yKyzaH4z50L-GsICY3a3qZf8tN6XBCGFVexwQjzrPA8azhE)
 
-## Selected Pages
+## Selected UI Pages
 - Login Page for Patient or Care Provider
 
 ![Login Page for Patient or Care Provider](https://lh5.googleusercontent.com/P-GMlRZBQ-26sShnYVE_uUHy4JjN57BXCPa8wps7GRXC-b56DkoHn7f0MYZBCIiofU2kFhaKlhVR3QLDuKqPZhe26iNHLIfvaM6NpYKnnqmyhyGsFFGTWAQKho9orrTuf_l2_Wdh)
