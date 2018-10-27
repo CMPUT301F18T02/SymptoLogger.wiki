@@ -11,3 +11,8 @@ https://www.thefreedictionary.com/
 Last date accessed: 2018-10-22 
 
 3. [Figma](https://www.figma.com) was used for the User Interface.
+
+4. androidTest branch vs. test branch in android studio
+https://stackoverflow.com/questions/34397524/whats-the-difference-between-src-androidtest-and-src-test-folders/34397590#34397590  
+User: https://stackoverflow.com/users/1442734/bipi  
+Date: 2018-10-27
