@@ -24,6 +24,7 @@
 * [7.1 CareProviderAddPatient](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.1-CareProviderAddPatient)
 * [7.2 DisplayUserIDsAndLogin](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.2-DisplayUserIDsAndLogin)
 * [8.1 EncryptRecordPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-8.1-EncryptRecordPhotos)
+* [8.2 MakeCommentsAChat](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-8.2-MakeCommentsAChat)
 
 **UI Mockup and Storyboard**
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
