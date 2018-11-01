@@ -47,4 +47,8 @@
        </ul>
     </td>
   </tr>
+  <tr>
+    <td>Additional Comment</td>
+    <td>Wow Factor</td>
+  </tr>
 </table>  
