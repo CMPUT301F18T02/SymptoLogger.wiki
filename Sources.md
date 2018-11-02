@@ -16,3 +16,5 @@ Last date accessed: 2018-10-22
 https://stackoverflow.com/questions/34397524/whats-the-difference-between-src-androidtest-and-src-test-folders/34397590#34397590  
 User: https://stackoverflow.com/users/1442734/bipi  
 Date: 2018-10-27
+
+5. [draw.io](https://draw.io) was used for the UML diagram.
