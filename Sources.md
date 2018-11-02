@@ -18,3 +18,7 @@ User: https://stackoverflow.com/users/1442734/bipi
 Date: 2018-10-27
 
 5. [draw.io](https://draw.io) was used for the UML diagram.
+
+6. Image link in HTML:  
+https://www.rapidtables.com/web/html/html-link.html  
+Date: 2018-11-02
