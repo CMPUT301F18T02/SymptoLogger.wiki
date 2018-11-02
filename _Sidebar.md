@@ -30,6 +30,10 @@
 **UI Mockup and Storyboard**
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
 
+
+**UML Diagram**
+* [_SymptoLogger_ UML Diagram]()
+
 **Release Planning**
 * [Release Plan](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-Plan)
 
