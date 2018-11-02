@@ -32,7 +32,7 @@
 
 
 **UML Diagram**
-* [_SymptoLogger_ UML Diagram]()
+* [_SymptoLogger_ UML Diagram](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/SymptoLogger-UML-Diagram)
 
 **Release Planning**
 * [Release Plan](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-Plan)
