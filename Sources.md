@@ -27,3 +27,8 @@ Date: 2018-11-02
 https://stackoverflow.com/questions/4152726/how-to-wrap-text-to-next-line-in-an-android-textview?rq=1  
 User: https://stackoverflow.com/users/4570466/raimi-bin-karim  
 Date: 2018-11-11
+
+8. That EditText.getText() does not return null, but empty string ...  
+https://stackoverflow.com/questions/19590472/does-edittext-gettext-ever-returns-null  
+User: https://stackoverflow.com/users/603742/stinepike  
+Date: 2018-11-11
