@@ -22,3 +22,8 @@ Date: 2018-10-27
 6. Image link in HTML:  
 https://www.rapidtables.com/web/html/html-link.html  
 Date: 2018-11-02
+
+7. Using textMultiLine to wrap input text:  
+https://stackoverflow.com/questions/4152726/how-to-wrap-text-to-next-line-in-an-android-textview?rq=1  
+User: https://stackoverflow.com/users/4570466/raimi-bin-karim  
+Date: 2018-11-11
