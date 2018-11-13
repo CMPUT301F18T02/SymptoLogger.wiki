@@ -6,6 +6,10 @@ Welcome to the _SymptoLogger_ wiki! Here, you will be able to find out all about
 
 _SymptoLogger_ is an app that is designed to help patients keep track of their health concerns so that they are able to share this information with their health care providers. In order to do this, _SymptoLogger_ allows patients to add concerns, whatever they may be, and enables them to log the symptoms and take photos to monitor any change in symptomatology.
 
+# Elasticsearch Servers
+http://cmput301.softwareprocess.es:8080/cmput301f18t02
+http://cmput301.softwareprocess.es:8080/cmput301f18t02test
+
 # Contributors
 (Alphabetically, by surname)
 
