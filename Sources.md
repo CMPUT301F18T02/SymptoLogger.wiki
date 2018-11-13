@@ -32,3 +32,6 @@ Date: 2018-11-11
 https://stackoverflow.com/questions/19590472/does-edittext-gettext-ever-returns-null  
 User: https://stackoverflow.com/users/603742/stinepike  
 Date: 2018-11-11
+
+9. Jest Droid for ElasticSearch  
+https://github.com/searchbox-io/Jest/tree/master/jest-droid
