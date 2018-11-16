@@ -2,4 +2,4 @@ Below are instances of software reuse. The intent is to credit the original deve
 
 ***
 1. Included the 'com.android.support:design:28.0.0' for the Floating Action Button widget.
-2. Used jest-droid 2.0.1 for Elasticsearch with Android.
+2. Used [jest-droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) 2.0.1 for Elasticsearch with Android.
