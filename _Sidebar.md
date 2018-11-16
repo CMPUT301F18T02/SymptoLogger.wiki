@@ -41,5 +41,6 @@
 * [_SymptoLogger_ Glossary](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
 * [Sources of Information](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Information-Sources)
 
-**Sources**
-* [Sources and Acknowledgements](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
+**Sources and Acknowledgements**
+* [Sources](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Sources)
+* [Reuse Statement](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Reuse-Statement)
