@@ -35,3 +35,7 @@ Date: 2018-11-11
 
 9. Jest Droid for ElasticSearch  
 https://github.com/searchbox-io/Jest/tree/master/jest-droid
+
+10. Problems with a legacy library  
+https://developers.google.com/maps/documentation/android-sdk/config#specify_requirement_for_apache_http_legacy_library  
+Date: 2018-11-19
