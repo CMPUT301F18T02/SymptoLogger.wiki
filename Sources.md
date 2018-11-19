@@ -39,3 +39,9 @@ https://github.com/searchbox-io/Jest/tree/master/jest-droid
 10. Problems with a legacy library  
 https://developers.google.com/maps/documentation/android-sdk/config#specify_requirement_for_apache_http_legacy_library  
 Date: 2018-11-19
+
+11. putExtras(Bundle) for intent  
+https://stackoverflow.com/questions/8452526/android-can-i-use-putextra-to-pass-multiple-values  
+User: https://stackoverflow.com/users/1352602/steve  
+Date: 2018-11-19
+
