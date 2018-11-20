@@ -48,7 +48,7 @@ Date: 2018-11-19
 12. lonelyTwitter  
 Joshua Campbell, Zharkyn Kassenov, Ian Watts, Stephen Romansky
 
-13. 
+13. com.android.support:design:28.0.0 library from Android Studio
 
 14. tamm-FeelsBook  
 Patrick Tamm
