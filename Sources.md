@@ -45,3 +45,11 @@ https://stackoverflow.com/questions/8452526/android-can-i-use-putextra-to-pass-m
 User: https://stackoverflow.com/users/1352602/steve  
 Date: 2018-11-19
 
+12. lonelyTwitter  
+Joshua Campbell, Zharkyn Kassenov, Ian Watts, Stephen Romansky
+
+13. 
+
+14. tamm-FeelsBook  
+Patrick Tamm
+
