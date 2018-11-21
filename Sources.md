@@ -53,3 +53,6 @@ Joshua Campbell, Zharkyn Kassenov, Ian Watts, Stephen Romansky
 14. tamm-FeelsBook  
 Patrick Tamm
 
+15. EDMT Dev, Android Studio Tutorial - Grid Layout and CardView,  
+https://www.youtube.com/watch?v=VUPM387qyrw, 2017-11-16  
+Date: 2018-11-20
