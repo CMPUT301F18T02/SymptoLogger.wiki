@@ -46,7 +46,8 @@
         <td>Related Items</td>
         <td>
             <ul>
-                <li>UC 1.6, 2.1</li> 
+                <li>UC 1.6, 2.1</li>
+                <li>US 11.07.01</li>
             </ul>
         </td>
     </tr>
