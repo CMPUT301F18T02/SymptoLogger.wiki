@@ -30,6 +30,8 @@
 * [9.2 UseSameProfileOnDifferentDevice](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.2-UseSameProfileOnDifferentDevice)
 * [9.3 PatientShareProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.3-PatientShareProfile)
 * [9.4 ChooseFromAvailableBodyLocations](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.4-ChooseFromAvailableBodyLocations)
+* [9.6 AddAndRemoveBodyModelPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.5-AddAndRemoveBodyModelPhotos
+)
 
 **UI Mockup and Storyboard**
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
