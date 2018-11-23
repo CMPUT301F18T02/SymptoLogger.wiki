@@ -32,6 +32,7 @@
 * [9.4 ChooseFromAvailableBodyLocations](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.4-ChooseFromAvailableBodyLocations)
 * [9.5 AddAndRemoveBodyModelPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.5-AddAndRemoveBodyModelPhotos
 )
+* [9.6 LabelBodyModelPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.6-LabelBodyModelPhotos)
 * [10.1 StoreBodyModelPhotosLocallyAndRemotely](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-10.1-StoreBodyModelPhotosLocallyAndRemotely)
 
 **UI Mockup and Storyboard**
