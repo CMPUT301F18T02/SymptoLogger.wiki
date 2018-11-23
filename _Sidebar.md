@@ -34,6 +34,7 @@
 )
 * [9.6 LabelBodyModelPhotos](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.6-LabelBodyModelPhotos)
 * [10.1 StoreBodyModelPhotosLocallyAndRemotely](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-10.1-StoreBodyModelPhotosLocallyAndRemotely)
+* [10.2 HostOnElasticSearch](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-10.2-HostOnElasticSearch)
 
 **UI Mockup and Storyboard**
 * [UI Demo](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UI)
