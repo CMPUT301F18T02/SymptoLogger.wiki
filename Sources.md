@@ -56,3 +56,7 @@ Patrick Tamm
 15. EDMT Dev, Android Studio Tutorial - Grid Layout and CardView,  
 https://www.youtube.com/watch?v=VUPM387qyrw, 2017-11-16  
 Date: 2018-11-20
+
+16. Date type in elasticsearch  
+https://www.elastic.co/guide/en/elasticsearch/reference/current/date.html  
+Date: 2018-11-24
