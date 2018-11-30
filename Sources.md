@@ -60,3 +60,15 @@ Date: 2018-11-20
 16. Date type in elasticsearch  
 https://www.elastic.co/guide/en/elasticsearch/reference/current/date.html  
 Date: 2018-11-24
+
+17. Deleting by search query for ElasticSearch
+https://www.elastic.co/guide/en/elasticsearch/reference/6.5/docs-delete-by-query.html
+Date: 2018-11-29
+
+18. Multiple search parameters for Elasticsearch  
+https://www.elastic.co/guide/en/elasticsearch/guide/current/multi-query-strings.html  
+Date: 2018-11-29
+
+19. Search in Elasticsearch  
+https://www.elastic.co/guide/en/elasticsearch/reference/6.5/search-search.html  
+Date: 2018-11-29
