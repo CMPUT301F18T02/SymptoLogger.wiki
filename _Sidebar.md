@@ -25,7 +25,6 @@
 * [7.2 DisplayUserIDsAndLogin](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-7.2-DisplayUserIDsAndLogin)
 * [8.1 EncryptRecord](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-8.1-EncryptRecord)
 * [8.2 MakeCommentsAChat](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-8.2-MakeCommentsAChat)
-* [8.3 FlagConcernAsOK](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-8.3-FlagConcernAsOK)
 * [9.1 UserLogin](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.1-UserLogin)
 * [9.2 UseSameProfileOnDifferentDevice](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.2-UseSameProfileOnDifferentDevice)
 * [9.3 PatientShareProfile](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/UC-9.3-PatientShareProfile)
