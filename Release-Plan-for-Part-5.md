@@ -11,7 +11,7 @@
     <li>Intent testing (November 29th, 2018.)</li>
     <li>Offline mode (November 29th, 2018).</li>
     <li>Display contact info (November 30th, 2018).</li>
-    <li>UC 8.2, 8.3 (November 30th, 2018).</li>
+    <li>UC 8.2 (November 30th, 2018).</li>
     <li>UC 8.1: Encryption (November 30th, 2018).</li>
     <li>Care Provider view: distinct from Patient view (November 27th, 2018).</li>
     <li>Care Providers add new patients (November 27th, 2018).</li>
