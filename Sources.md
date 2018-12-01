@@ -72,3 +72,7 @@ Date: 2018-11-29
 19. Search in Elasticsearch  
 https://www.elastic.co/guide/en/elasticsearch/reference/6.5/search-search.html  
 Date: 2018-11-29
+
+20. Information on Random() class  
+https://docs.oracle.com/javase/8/docs/api/java/util/Random.html  
+Date: 2018-12-01
