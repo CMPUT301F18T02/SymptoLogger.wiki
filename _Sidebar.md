@@ -45,6 +45,7 @@
 **Release Planning**
 * [Release Plan](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-Plan)
 * [Release Plan for Part 5](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-Plan-for-Part-5)
+* [Release Plan for "Future" Project Parts](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Release-plan-for-"future"-project)
 
 **Glossary and Additional Information**
 * [_SymptoLogger_ Glossary](https://github.com/CMPUT301F18T02/SymptoLogger/wiki/Glossary)
