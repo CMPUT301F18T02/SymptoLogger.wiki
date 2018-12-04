@@ -10,7 +10,7 @@ _SymptoLogger_ is an app that is designed to help patients keep track of their h
 http://cmput301.softwareprocess.es:8080/cmput301f18t02
 
 # Link to Promotional Video
-`Available at 5 p.m., December 4th, 2018`
+https://www.youtube.com/watch?v=I99ZkfNNOOk&feature=youtu.be
 
 # Contributors
 (Alphabetically, by surname)
