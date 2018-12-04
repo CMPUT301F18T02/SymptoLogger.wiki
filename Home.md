@@ -8,7 +8,9 @@ _SymptoLogger_ is an app that is designed to help patients keep track of their h
 
 # Elasticsearch Servers
 http://cmput301.softwareprocess.es:8080/cmput301f18t02
-http://cmput301.softwareprocess.es:8080/cmput301f18t02test
+
+# Link to Promotional Video
+`Available at 5 p.m., December 4th, 2018`
 
 # Contributors
 (Alphabetically, by surname)
