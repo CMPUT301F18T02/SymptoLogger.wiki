@@ -11,7 +11,7 @@ http://cmput301.softwareprocess.es:8080/cmput301f18t02
 
 # Link to Promotional Video
 
-<iframe width="789" height="444" src="https://www.youtube.com/embed/I99ZkfNNOOk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=I99ZkfNNOOk&feature=youtu.be
 
 
 # Contributors
